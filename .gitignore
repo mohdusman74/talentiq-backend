@@ -1,0 +1,94 @@
+
+############################
+# Maven
+############################
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# Maven Wrapper
+.mvn/wrapper/maven-wrapper.jar
+
+############################
+# Java
+############################
+*.class
+*.log
+hs_err_pid*
+replay_pid*
+
+############################
+# Build Artifacts
+############################
+build/
+dist/
+*.jar
+*.war
+*.ear
+*.nar
+
+############################
+# Spring Tool Suite / Eclipse
+############################
+.apt_generated/
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache/
+
+############################
+# IntelliJ IDEA
+############################
+.idea/
+*.iml
+*.iws
+*.ipr
+
+############################
+# VS Code
+############################
+.vscode/
+
+############################
+# NetBeans
+############################
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+############################
+# Unit Test Reports
+############################
+TEST*.xml
+
+############################
+# Operating System Files
+############################
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+############################
+# Temporary Files
+############################
+*.tmp
+*.swp
+*.bak
+
+############################
+# Large Media Files
+############################
+*.mp4
+*.tiff
+*.avi
+*.flv
+*.mov
+*.wmv
+
+############################
+# Project Documentation
+############################
+# Keep HELP.md tracked
